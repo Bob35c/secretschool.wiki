@@ -1,0 +1,1 @@
+Welcome to Secret School! In Secret School, we can make and build things! This website is all for students to experience!
